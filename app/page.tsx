@@ -69,7 +69,7 @@ const steps = [
 const quickPoints = [
   "Dos formularios listos",
   "Modo demo incluido",
-  "Tests y CI",
+  "Tests incluidos",
 ] as const;
 
 const environmentExample = `# 1. Copia las variables de entorno

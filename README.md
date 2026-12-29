@@ -25,7 +25,7 @@ Las versiones están fijadas de forma exacta y el proyecto incluye `package-lock
 - **Modo demo seguro:** sin IDs de Formspree no se rompe nada; se muestra un aviso con la variable que falta y no se envían datos.
 - **Diseño responsive:** Tailwind CSS 4 con tokens propios, sin fuentes externas ni CDN.
 - **SEO técnico:** metadatos, canonical, Open Graph, Twitter Card, `sitemap.xml`, `robots.txt` y 404 personalizada.
-- **Calidad:** TypeScript estricto, ESLint, Prettier, Vitest + Testing Library, Playwright, axe-core, GitHub Actions y Dependabot.
+- **Calidad:** TypeScript estricto, ESLint, Prettier, Vitest + Testing Library, Playwright, axe-core y Dependabot.
 
 ## Requisitos
 
@@ -120,13 +120,13 @@ e2e/                      Pruebas de extremo a extremo con Playwright
 - Los campos incluyen un honeypot `_gotcha` y el asunto del aviso se envía con `data: { _subject: ... }`.
 - `NEXT_PUBLIC_SITE_URL` se usa para canonical, sitemap, robots y Open Graph; en Vercel se resuelve con las variables del sistema.
 
-## Pruebas y CI
+## Pruebas
 
 - **Vitest + Testing Library:** configuración y modo demo, validación, errores traducidos, estados de envío, éxito, reinicio y foco.
 - **Playwright:** envío de contacto y newsletter con red interceptada, errores de validación, errores de Formspree, fallo de red, navegación, 404, sitemap, robots y enlace de salto.
 - **axe-core:** etiquetas WCAG 2.1 A/AA en portada, contacto, guía y 404, en escritorio y móvil, sin violaciones.
-- **GitHub Actions:** `.github/workflows/ci.yml` ejecuta formato, lint, tipos, tests, build y Playwright en Node 26.
-- **Dependabot:** actualizaciones semanales de npm y GitHub Actions.
+- **Dependabot:** actualizaciones semanales de las dependencias npm.
+- **Despliegue:** el flujo de build y publicación lo gestiona Vercel.
 
 ## Despliegue en Vercel
 
