@@ -143,4 +143,8 @@ e2e/                      Pruebas de extremo a extremo con Playwright
 
 ## Origen
 
-Basado en el ejemplo original [`with-formspree`](https://github.com/vercel/next.js/tree/canary/examples/with-formspree) de Vercel y la integración oficial de Formspree para Next.js. Repositorio privado sin archivo `LICENSE`.
+Basado en el ejemplo original [`with-formspree`](https://github.com/vercel/next.js/tree/canary/examples/with-formspree) de Vercel y la integración oficial de Formspree para Next.js.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](./LICENSE).
